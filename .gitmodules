@@ -7,3 +7,9 @@
 [submodule "mai-os-3"]
 	path = mai-os-3
 	url = https://github.com/specapa/mai-os-3
+[submodule "mai-os-3-clone"]
+	path = mai-os-3-clone
+	url = https://github.com/specapa/mai-os-3-clone
+[submodule "mai-os-4"]
+	path = mai-os-4
+	url = https://github.com/specapa/mai-os-4
